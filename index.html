@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>나만의 모멘텀</title>
+</head>
+<body>
+    <div id="weather">
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="main-container">
+        <h2 id="clock">00:00:00</h2>
+        
+        <form class="hidden" id="login-form">
+            <input required maxlength="15" type="text" placeholder="이름이 무엇인가요?" />
+            <button>확인</button>
+        </form>
+        
+        <h1 id="greeting" class="hidden"></h1>
+        
+        <form id="todo-form">
+            <input type="text" placeholder="오늘의 할 일을 적고 엔터를 누르세요!" required />
+        </form>
+        
+        <ul id="todo-list"></ul>
+    </div>
+
+    <div id="quote">
+        <span></span>
+        <span></span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
